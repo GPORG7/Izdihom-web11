@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Izdihom AI | Sun’iy intellekt media xizmatlari</title>
+    <!-- Meta teglar -->
+    <meta name="description" content="Izdihom AI – sun’iy intellekt asosidagi kreativ dizayn va video xizmatlar. Poster, reel, oylik paketlar. Tezkor va sifatli.">
+    <meta property="og:title" content="Izdihom AI Media">
+    <meta property="og:description" content="AI asosidagi poster va video xizmatlari. Professional narxlar.">
+    <meta property="og:image" content="https://iili.io/B7rbMGI.png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="https://iili.io/B7rbMGI.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background-color: #f5f5f7; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif; color: #1d1d1f; line-height: 1.4; scroll-behavior: smooth; }
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 2rem; }
+        .hero { padding: 5rem 0 3rem; text-align: center; background: radial-gradient(ellipse at 70% 30%, rgba(255,255,245,0.8), #f5f5f7); }
+        .hero h1 { font-size: 3.5rem; font-weight: 700; letter-spacing: -0.02em; background: linear-gradient(135deg, #1c1c1e, #3a3a3e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .hero .sub { font-size: 1.25rem; color: #6e6e73; margin-top: 1rem; font-weight: 500; }
+        .badge-ai { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(0,0,0,0.04); backdrop-filter: blur(20px); padding: 0.5rem 1.2rem; border-radius: 40px; font-size: 0.9rem; font-weight: 500; margin-bottom: 1.5rem; }
+        .logo-area { display: flex; align-items: center; gap: 1rem; justify-content: center; margin-bottom: 1.5rem; }
+        .logo-icon img { width: 60px; height: 60px; border-radius: 20px; object-fit: cover; box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
+        .logo-text h1 { font-size: 2rem; font-weight: 800; }
+        .section-title { text-align: center; margin: 4rem 0 2rem; }
+        .section-title h2 { font-size: 2.2rem; font-weight: 600; }
+        .section-title p { color: #6e6e73; margin-top: 0.5rem; }
+        .services-grid { display: flex; flex-wrap: wrap; gap: 2rem; justify-content: center; margin: 2rem 0; }
+        .card { background: #ffffff; border-radius: 2rem; box-shadow: 0 12px 30px rgba(0,0,0,0.05); flex: 1; min-width: 260px; transition: all 0.3s; border: 1px solid rgba(0,0,0,0.05); }
+        .card:hover { transform: translateY(-6px); box-shadow: 0 24px 42px rgba(0,0,0,0.1); }
+        .card-header { padding: 1.8rem 1.5rem 0.5rem; }
+        .card-header i { font-size: 2.2rem; background: #f5f5f7; padding: 12px; border-radius: 24px; color: #0071e3; }
+        .card-header h3 { font-size: 1.8rem; font-weight: 600; margin-top: 1rem; }
+        .price-list { padding: 0.5rem 1.5rem; }
+        .price-item { display: flex; justify-content: space-between; padding: 0.75rem 0; border-bottom: 1px solid #e8e8ed; }
+        .service-price { font-weight: 700; color: #0071e3; }
+        .btn-request { display: block; width: calc(100% - 2rem); margin: 1rem 1rem 1.5rem; background: #0071e3; color: white; border: none; border-radius: 980px; padding: 0.8rem 0; font-weight: 600; cursor: pointer; text-align: center; transition: 0.2s; }
+        .btn-request:hover { background: #005bbf; transform: scale(0.98); }
+        .pricing-cards { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin: 2rem 0; }
+        .package { background: #ffffff; border-radius: 2rem; width: 310px; padding: 1.8rem 1.5rem; box-shadow: 0 12px 24px -8px rgba(0,0,0,0.08); border: 1px solid #f0f0f0; display: flex; flex-direction: column; }
+        .package.recommended { border: 1px solid #0071e3; position: relative; }
+        .rec-tag { position: absolute; top: -12px; right: 20px; background: #0071e3; color: white; font-size: 0.7rem; padding: 4px 12px; border-radius: 40px; }
+        .package-name { font-size: 1.7rem; font-weight: 700; }
+        .package-price { font-size: 2rem; font-weight: 800; margin: 0.8rem 0; }
+        .feature-list { list-style: none; margin: 1rem 0 1.5rem; flex-grow: 1; }
+        .feature-list li { padding: 0.4rem 0; display: flex; gap: 0.6rem; align-items: center; }
+        .feature-list i { color: #28a745; width: 20px; }
+        .btn-package { 
+            background: #1d1d1f; 
+            color: white; 
+            border: none; 
+            border-radius: 980px; 
+            padding: 0.9rem 0; 
+            font-weight: 600; 
+            font-size: 1rem;
+            cursor: pointer; 
+            text-align: center;
+            width: 100%;
+            transition: 0.2s;
+            margin-top: 0.5rem;
+        }
+        .btn-package:hover { background: #3a3a3e; transform: scale(0.98); }
+        .trust-badges { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin: 2rem 0; background: white; padding: 1rem; border-radius: 3rem; }
+        .trust-badges i { font-size: 2rem; color: #2c3e50; }
+        .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.4); backdrop-filter: blur(8px); align-items: center; justify-content: center; z-index: 1000; }
+        .modal-content { background: #ffffff; border-radius: 2rem; max-width: 480px; width: 90%; padding: 2rem; animation: fadeUp 0.2s ease; }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .modal-input { width: 100%; padding: 1rem; border: 1px solid #d2d2d7; border-radius: 1rem; margin-bottom: 1rem; font-family: inherit; font-size: 1rem; }
+        .modal-input:focus { outline: none; border-color: #0071e3; box-shadow: 0 0 0 3px rgba(0,113,227,0.2); }
+        .modal-actions { display: flex; gap: 0.8rem; margin-top: 1rem; }
+        .modal-submit { flex: 1; background: #0071e3; border: none; border-radius: 980px; padding: 0.8rem; color: white; font-weight: 600; cursor: pointer; font-size: 1rem; transition: 0.2s; }
+        .modal-submit:hover { background: #005bbf; }
+        .modal-cancel { flex: 1; background: #e8e8ed; border: none; border-radius: 980px; padding: 0.8rem; cursor: pointer; font-weight: 600; transition: 0.2s; }
+        .toast { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%); background: #1d1d1f; color: white; padding: 12px 24px; border-radius: 60px; opacity: 0; transition: opacity 0.2s; pointer-events: none; z-index: 1100; font-weight: 500; }
+        .stats { text-align: center; margin: 1rem 0; font-size: 0.9rem; color: #0071e3; }
+        footer { text-align: center; padding: 2rem 0; color: #8e8e93; border-top: 1px solid #e8e8ed; margin-top: 2rem; }
+        footer p { margin: 0.3rem 0; }
+        @media (max-width: 768px) { .container { padding: 0 1rem; } .hero h1 { font-size: 2.2rem; } }
+    </style>
+</head>
+<body>
+<div class="hero">
+    <div class="container">
+        <div class="logo-area">
+            <div class="logo-icon"><img src="https://iili.io/B7rbMGI.png" alt="Izdihom logo"></div>
+            <div class="logo-text"><h1>izdihom</h1></div>
+        </div>
+        <div class="badge-ai"><i class="fas fa-microchip"></i> AI Media xizmatlari &nbsp;|&nbsp; <i class="fas fa-chart-line"></i> Professional</div>
+        <div class="sub">Neyron tarmoqlar asosida kreativ dizayn va video ishlab chiqarish</div>
+    </div>
+</div>
+<div class="container">
+    <div class="section-title"><h2>Asosiy xizmatlar</h2><p>Zamonaviy brending uchun AI quvvati</p></div>
+    <div class="services-grid">
+        <div class="card"><div class="card-header"><i class="fas fa-pen-fancy"></i><h3>AI Dizayn</h3></div><div class="price-list"><div class="price-item"><span>1 poster (1 variant)</span><span class="service-price">60 000 so‘m</span></div><div class="price-item"><span>1 poster (4 variant)</span><span class="service-price">102 000 so‘m</span></div></div><button class="btn-request" data-service="AI Dizayn" data-detail="1 poster (1 variant) 60,000 so‘m">Poster buyurtma</button></div>
+        <div class="card"><div class="card-header"><i class="fas fa-video"></i><h3>AI Video</h3></div><div class="price-list"><div class="price-item"><span>8 sekund video</span><span class="service-price">120 000 so‘m</span></div><div class="price-item"><span>25–30 sekund Reel</span><span class="service-price">384 000 so‘m</span></div></div><button class="btn-request" data-service="AI Video" data-detail="8 sek video 120,000 so‘m">Video buyurtma</button></div>
+    </div>
+    <div class="section-title"><h2>Maxsus oylik tariflar</h2><p>Sizning ehtiyojingizga mos paketlar</p></div>
+    <div class="pricing-cards">
+        <div class="package">
+            <div class="package-name">START</div>
+            <div class="package-price">1 308 000 so‘m</div>
+            <ul class="feature-list"><li><i class="fas fa-check"></i> 4 ta Reel</li><li><i class="fas fa-check"></i> 4 ta poster</li><li><i class="fas fa-check"></i> 1 variant</li></ul>
+            <button class="btn-package" data-plan="START (4 Reel + 4 Poster) — 1 308 000 so‘m">Tanlash</button>
+        </div>
+        <div class="package recommended">
+            <div class="rec-tag">TAVSIYA</div>
+            <div class="package-name">STANDART</div>
+            <div class="package-price">2 028 000 so‘m</div>
+            <ul class="feature-list"><li><i class="fas fa-check"></i> 6 ta Reel</li><li><i class="fas fa-check"></i> 8 ta poster</li><li><i class="fas fa-check"></i> 2 variant + musiqa</li></ul>
+            <button class="btn-package" data-plan="STANDART (6 Reel + 8 Poster) — 2 028 000 so‘m">Tanlash</button>
+        </div>
+        <div class="package">
+            <div class="package-name">BIZNES</div>
+            <div class="package-price">4 068 000 so‘m</div>
+            <ul class="feature-list"><li><i class="fas fa-check"></i> 12 ta Reel</li><li><i class="fas fa-check"></i> 12 ta poster</li><li><i class="fas fa-check"></i> 4 variant, 4K</li></ul>
+            <button class="btn-package" data-plan="BIZNES (12 Reel + 12 Poster) — 4 068 000 so‘m">Tanlash</button>
+        </div>
+    </div>
+    <div class="trust-badges">
+        <i class="fab fa-cc-visa"></i> <i class="fab fa-cc-mastercard"></i> <i class="fas fa-credit-card"></i> <span>Payme | Click</span>
+    </div>
+    <div class="stats" id="statsCounter">📊 Bugungi so‘rovlar: 0</div>
+    <div style="background:#f9f9fb; border-radius:2rem; padding:1rem; margin:1rem 0 2rem; text-align:center"><p>📌 Videolar davomiyligi o‘rtacha 25–30 soniya. Narxlar qisqartirilgan.</p></div>
+</div>
+<footer>
+    <div class="container">
+        <p>© 2025 Izdihom Marketing Agency — AI asosidagi media xizmatlar</p>
+        <p>📞 So‘rov yuboring, operatorlar 30 daqiqa ichida aloqaga chiqadi</p>
+    </div>
+</footer>
+
+<div id="requestModal" class="modal">
+    <div class="modal-content">
+        <h3>So‘rov qoldirish</h3>
+        <div id="modalPlanName" class="selected-plan" style="margin-bottom: 1rem; color: #0071e3;">Tanlangan: —</div>
+        <input type="text" id="fullName" class="modal-input" placeholder="Ismingiz (masalan: Alisher)" autocomplete="name">
+        <input type="tel" id="phoneNumber" class="modal-input" placeholder="Telefon raqam (+998901234567)" autocomplete="tel">
+        <textarea id="commentText" class="modal-input" rows="2" placeholder="Izoh yoki savol (ixtiyoriy)"></textarea>
+        <div class="modal-actions">
+            <button id="modalSubmitBtn" class="modal-submit">Yuborish</button>
+            <button id="modalCancelBtn" class="modal-cancel">Bekor qilish</button>
+        </div>
+    </div>
+</div>
+<div id="toastMsg" class="toast">✅ Xabar yuborildi!</div>
+
+<script>
+    const BOT_TOKEN = "8563248702:AAEBpAPk9OmtvNl5HrbJT-wpzhRsxp89noE";
+    const ADMIN_CHAT_ID = "7534509370";
+    let currentSelectedPlan = "";
+    let requestCount = localStorage.getItem('requestCount') ? parseInt(localStorage.getItem('requestCount')) : 0;
+    document.getElementById('statsCounter').innerText = `📊 Bugungi so‘rovlar: ${requestCount}`;
+
+    const modal = document.getElementById("requestModal");
+    const modalPlanName = document.getElementById("modalPlanName");
+    const nameInput = document.getElementById("fullName");
+    const phoneInput = document.getElementById("phoneNumber");
+    const commentInput = document.getElementById("commentText");
+    const submitBtn = document.getElementById("modalSubmitBtn");
+    const cancelBtn = document.getElementById("modalCancelBtn");
+    const toastEl = document.getElementById("toastMsg");
+
+    function showToast(msg, isErr = false) { 
+        toastEl.textContent = msg; 
+        toastEl.style.backgroundColor = isErr ? "#d33" : "#1d1d1f"; 
+        toastEl.style.opacity = "1"; 
+        setTimeout(() => toastEl.style.opacity = "0", 3000); 
+    }
+
+    async function sendToTelegram(plan, name, phone, comment) {
+        const text = `🆕 *YANGI BUYURTMA* 🆕\n\n📦 *Tarif:* ${plan}\n👤 *Ism:* ${name || "Ko‘rsatilmagan"}\n📞 *Telefon:* ${phone}\n💬 *Izoh:* ${comment || "Yo‘q"}\n🕒 Vaqt: ${new Date().toLocaleString()}`;
+        try {
+            const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+                method: "POST", 
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ chat_id: ADMIN_CHAT_ID, text: text, parse_mode: "Markdown" })
+            });
+            const data = await res.json();
+            return data.ok;
+        } catch(e) { 
+            console.error(e);
+            return false; 
+        }
+    }
+
+    function openModal(plan) { 
+        currentSelectedPlan = plan; 
+        modalPlanName.innerText = `Tanlangan: ${plan}`; 
+        nameInput.value = ""; 
+        phoneInput.value = ""; 
+        commentInput.value = ""; 
+        modal.style.display = "flex"; 
+    }
+
+    function closeModal() { modal.style.display = "none"; }
+
+    async function submitRequest() {
+        const name = nameInput.value.trim();
+        let phone = phoneInput.value.trim();
+        if (!phone) { showToast("Telefon raqam kiriting!", true); return; }
+        if (!phone.match(/^[\+]?[0-9]{9,15}$/)) { showToast("Noto‘g‘ri format! +998901234567", true); return; }
+        
+        submitBtn.disabled = true; 
+        submitBtn.innerText = "Yuborilmoqda...";
+        
+        const ok = await sendToTelegram(currentSelectedPlan, name, phone, commentInput.value.trim());
+        if (ok) {
+            requestCount++;
+            localStorage.setItem('requestCount', requestCount);
+            document.getElementById('statsCounter').innerText = `📊 Bugungi so‘rovlar: ${requestCount}`;
+            showToast("✅ So‘rov qabul qilindi! Operator aloqaga chiqadi.");
+            closeModal();
+        } else { 
+            showToast("❌ Xatolik! Iltimos, qaytadan uruning.", true); 
+        }
+        submitBtn.disabled = false; 
+        submitBtn.innerText = "Yuborish";
+    }
+
+    document.querySelectorAll(".btn-request").forEach(btn => btn.addEventListener("click", () => openModal(`${btn.getAttribute("data-service")} | ${btn.getAttribute("data-detail")}`)));
+    document.querySelectorAll(".btn-package").forEach(btn => btn.addEventListener("click", () => openModal(btn.getAttribute("data-plan"))));
+    submitBtn.addEventListener("click", submitRequest);
+    cancelBtn.addEventListener("click", closeModal);
+    window.addEventListener("click", (e) => { if (e.target === modal) closeModal(); });
+</script>
+</body>
+</html>
